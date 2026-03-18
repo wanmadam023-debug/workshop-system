@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Workshop Registration</title>
+</head>
+<body>
+
+<h2>Register</h2>
+
+<form action="insert.php" method="POST">
+    Name: <input type="text" name="name" required><br><br>
+    Email: <input type="email" name="email" required><br><br>
+    Age: <input type="number" name="age"><br><br>
+    Course: <input type="text" name="course"><br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female <br><br>
+
+    Hobbies:
+    <input type="checkbox" name="hobbies[]" value="Sports"> Sports
+    <input type="checkbox" name="hobbies[]" value="Music"> Music
+    <input type="checkbox" name="hobbies[]" value="Reading"> Reading <br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+<br>
+<a href="view.php">View Records</a>
+
+</body>
+</html>
